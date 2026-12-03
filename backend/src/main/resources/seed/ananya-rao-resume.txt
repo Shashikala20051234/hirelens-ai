@@ -1,0 +1,27 @@
+Ananya Rao
+Full-stack engineer — Bengaluru, India
+Email: candidate@hirelens.dev
+
+SUMMARY
+Full-stack engineer with 4.5 years of experience building production web applications.
+Comfortable owning a feature from PostgreSQL schema and Spring Boot API through a React interface.
+
+SKILLS
+Java, Spring Boot, Spring Security, Hibernate, JPA, REST API, SQL, PostgreSQL,
+React, TypeScript, Tailwind CSS, Docker, Git, JUnit, Mockito, System Design
+
+EXPERIENCE
+Software Engineer — Meridian Systems (2022 - Present)
+- Built and operated Spring Boot services backed by PostgreSQL.
+- Led the migration of a reporting dashboard to React and TypeScript.
+- Added integration tests with JUnit, Mockito and Testcontainers-style fixtures.
+
+Software Developer — CloudKite (2020 - 2022)
+- Maintained REST APIs and improved query performance on PostgreSQL.
+- Worked with product and design in two-week iterations.
+
+EDUCATION
+B.Tech in Computer Science
+National Institute of Technology Trichy, 2020
+
+Automated extraction note: this sample document is provided for local development.

@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+target/
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local uploads (resumes and profile photos)
+backend/uploads/
+frontend/uploads/
+
+# Test output
+coverage/

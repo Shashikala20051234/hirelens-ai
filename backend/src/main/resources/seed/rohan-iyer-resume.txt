@@ -1,0 +1,24 @@
+Rohan Iyer
+Backend developer — Pune, India
+Email: rohan@hirelens.dev
+
+SUMMARY
+Backend-focused developer with 2 years of experience building REST services and relational schemas.
+
+SKILLS
+Java, Spring Boot, Hibernate, JPA, REST API, SQL, PostgreSQL, MySQL,
+Docker, Git, JUnit, Mockito, Agile
+
+EXPERIENCE
+Backend Developer — Sable Retail (2024 - Present)
+- Built order and inventory APIs with Spring Boot and PostgreSQL.
+- Added unit and integration tests and participated in code review.
+
+Software Engineering Intern — Sable Retail (2023 - 2024)
+- Implemented small API endpoints and fixed data validation issues.
+
+EDUCATION
+B.E. in Information Technology
+Savitribai Phule Pune University, 2023
+
+Automated extraction note: this sample document is provided for local development.
